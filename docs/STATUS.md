@@ -12,6 +12,11 @@
 - CALM RAGE replaced ALUABRI as the first portfolio project.
 - Site switched to English by default with a language switcher (EN / UA / RU / 中文). All copy in `src/i18n/dict/*.ts`; URLs: `/` (en), `/uk`, `/ru`, `/zh`. hreflang + canonical per page. Chinese uses system CJK fonts. Form API errors follow the visitor’s language; submissions store `lang`.
 
+## 2026-12-05 — deployed
+- GitHub: github.com/plvn-code/superio (private, branch `main`).
+- Vercel: project `superio` in team **plvn** (`plvn1`, account danilpolovynkin2006), auto-deploys from `main` → https://superio-ten.vercel.app. `robots: noindex` still on.
+- **Forms do not store anything on Vercel** (read-only disk): visitors see "Request received", the submission only appears in Vercel runtime logs (`[inbox:contact] could not store submission`). Needs Telegram/email delivery before real traffic.
+
 ## Placeholders — replace before launch
 - `src/lib/site.ts` — email, phone, Telegram, socials, location.
 - `src/lib/projects.ts` — 2026-11-30: CALM RAGE (calmrage.store, `public/work/calmrage/`) replaced ALUABRI as the first project at the owner's request; ALUABRI screenshots stay in `public/work/aluabri/` in case it comes back. Earlier: ALUABRI added 2026-11-16 (screenshots of aluabri.vercel.app in `public/work/aluabri/`, WebP 1400×884 + 375×844 phone). LaSil (lasil.com.ua, Horoshop store) added 2026-11-17 in `public/work/lasil/`. BORIS UKRAINEC (borisukrainec.com) added 2026-11-22 in `public/work/boris-ukrainec/`. 3 placeholder projects ("Назва проєкту") and 8 partners ("Партнер") remain. When ALUABRI moves to aluabri.com.ua, update its `url` and result text. Add covers to `public/work/<slug>/`, partner logos/photos.
@@ -23,4 +28,3 @@
 - Real projects / partners from the owner.
 - Form delivery: send contact requests and new reviews to Telegram bot or email (Resend) — current file storage does not work on Vercel.
 - Review moderation flow (approve from Telegram → publish).
-- GitHub + Vercel — ask the owner first.

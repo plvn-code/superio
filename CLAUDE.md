@@ -15,6 +15,10 @@ npm run lint && npx tsc --noEmit    # must stay clean
 open -a "Google Chrome" http://localhost:3003
 ```
 
+## Deploy
+
+GitHub `plvn-code/superio` (private, `main`) → Vercel project `superio`, team plvn (`--scope plvn1`), auto-deploy on push → https://superio-ten.vercel.app. Push only when the user asks. Form submissions are NOT stored on Vercel yet (see docs/STATUS.md).
+
 ## Stack
 
 Next.js 15 App Router · React 19 · TypeScript strict · plain CSS (`src/app/globals.css`, tokens in `:root`) · next/font (Onest display — Cyrillic; Sora only for the Latin `superıo` wordmark; Manrope body; JetBrains Mono labels — all with the `cyrillic` subset). No DB.
