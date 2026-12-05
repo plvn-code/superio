@@ -33,20 +33,21 @@ type PlanBase = { id: PlanId; interest: InterestId; category: PricingCategoryId;
 
 /** Starting prices set by the owner (2026-11-06); AI video / photo and presentation are still estimates. */
 const planBase: PlanBase[] = [
+  // "Popular" plans come first so they fill the first row of the grid.
   { id: "business", interest: "website", category: "web", price: "$250", featured: true },
+  { id: "seo", interest: "seo", category: "growth", price: "$180", featured: true },
+  { id: "crm", interest: "crm", category: "apps", price: "$559", featured: true },
   { id: "mobile", interest: "app", category: "apps", price: "$500" },
   { id: "kiosk", interest: "kiosk", category: "apps", price: "$800" },
-  { id: "ai-assistant", interest: "ai", category: "ai", price: "$500", featured: true },
+  { id: "ai-assistant", interest: "ai", category: "ai", price: "$500" },
   { id: "bot", interest: "bot", category: "ai", price: "$180" },
   { id: "bot-basic", interest: "bot", category: "ai", price: "$100" },
   { id: "ai-video", interest: "ai-content", category: "design", price: "$290", unit: "video" },
   { id: "ai-photo", interest: "ai-content", category: "design", price: "$150", unit: "photos10" },
   { id: "branding", interest: "design", category: "design", price: "$100" },
   { id: "presentation", interest: "design", category: "design", price: "$190" },
-  { id: "seo", interest: "seo", category: "growth", price: "$180" },
   { id: "support", interest: "seo", category: "growth", price: "$80", unit: "month" },
   { id: "developer", interest: "developer", category: "growth", price: "$449", unit: "month" },
-  { id: "crm", interest: "crm", category: "apps", price: "$559" },
 ];
 
 export function getPlans(lang: Lang) {
