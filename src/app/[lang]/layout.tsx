@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: LangParams): Promise<Metadata
   const lang = await resolveLang(params);
   const t = getDict(lang).meta;
   return {
-    metadataBase: new URL("https://superio.agency"),
+    metadataBase: new URL("https://superio-it.com"),
     title: { default: t.title, template: "%s · Superio" },
     description: t.description,
     openGraph: {
