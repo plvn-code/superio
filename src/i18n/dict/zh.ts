@@ -697,9 +697,29 @@ export const zh: Dict = {
       result: "网店已在 borisukrainec.com 上线：目录中有 58 款商品，手机端底部菜单可直接跳转私信，门店页面附有路线，方便到店试穿。",
       captions: ["可按尺码挑选的“球鞋墙”", "如何辨别正品——吊牌与技术解析", "按品牌、颜色和尺码筛选的目录", "商品页", "首页的季节系列", "卡缅斯克门店及路线"],
     },
+    strong: {
+      title: "STRONG",
+      kind: "女装网店",
+      tags: ["网店", "Next.js", "移动优先", "商品目录", "自适应"],
+      summary:
+        "为乌克兰女装品牌 STRONG 打造的网店，品牌自 2021 年起自有生产：黑、白、可可色的 Vogue 风格设计，42 款商品的目录，无需在线支付——由客户经理发送付款信息。",
+      challenge:
+        "STRONG 在 Instagram 上拥有 10.3 万粉丝，此前通过 Instagram 和私密 Telegram 频道销售。品牌需要一个与其服装同样高端的网店，并把手机端放在首位。",
+      solution:
+        "我们以品牌配色——黑、白、可可色——从零打造网店：首屏在广告大片上叠加大号 STRONG 字标，另有 FW 26/27 新品陈列、可可色主题区块、羽绒服 Lookbook 和热销商品。目录支持分类以及按颜色和尺码筛选；商品页配有滑动图库、放大查看和固定的购买按钮，另有购物车和收藏。网店有意不接入在线支付：顾客下单后，由客户经理发送付款信息。",
+      result:
+        "网店已在 strongclo.com 上线：42 款带颜色和尺码的商品、FW 26/27 系列与热销款，移动端优先设计，让手机购物与品牌本身一样高端。",
+      captions: [
+        "STRONG 衣橱——首页分类",
+        "“温暖的巧克力”——可可色主题区块",
+        "羽绒服 Lookbook",
+        "自有生产——品牌数据",
+        "带分类和筛选的商品目录",
+        "可选颜色和尺码的商品页",
+      ],
+    },
     "project-three": { ...placeholder, kind: "移动应用", tags: ["iOS 与 Android", "预约", "支付", "推送通知"] },
     "project-four": { ...placeholder, kind: "Telegram 机器人 + AI 助手", tags: ["AI 助手", "Telegram", "CRM", "自动化"] },
-    "project-six": { ...placeholder, kind: "Web 平台 / 数据看板", tags: ["Web 应用", "数据看板", "访问权限", "API"] },
   },
   about: {
     metaTitle: "关于我们",

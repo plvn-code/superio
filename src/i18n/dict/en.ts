@@ -744,9 +744,29 @@ export const en = {
         "The Kamianske store with directions",
       ],
     },
+    strong: {
+      title: "STRONG",
+      kind: "Women’s clothing store",
+      tags: ["Online store", "Next.js", "Mobile first", "Catalog", "Responsive"],
+      summary:
+        "An online store for STRONG, a Ukrainian women’s clothing brand with its own production since 2021: a Vogue-style design in black, white and cocoa, a catalog of 42 models and ordering without online payment — the manager sends the details.",
+      challenge:
+        "STRONG has 103K followers on Instagram and sold through Instagram and a private Telegram channel. The brand needed a store as premium as its clothes, with the phone version as the top priority.",
+      solution:
+        "We built the store from scratch in the brand palette — black, white and cocoa: a large STRONG masthead over campaign shots on the first screen, the FW 26/27 new-in rail, a cocoa editorial block, a puffer lookbook and bestsellers. The catalog has categories and filters by color and size; product pages have a swipe gallery, zoom and a sticky buy button, plus a cart and a wishlist. Online payment was left out on purpose: the customer places an order and the manager sends the payment details.",
+      result:
+        "The store is live at strongclo.com: 42 models with colors and sizes, the FW 26/27 collection and bestsellers, designed mobile-first so shopping from a phone feels as premium as the brand.",
+      captions: [
+        "STRONG wardrobe — categories on the home page",
+        "“Chocolate that warms” — a cocoa editorial block",
+        "Puffer lookbook",
+        "Own production — facts about the brand",
+        "Catalog with categories and filters",
+        "Product page with colors and sizes",
+      ],
+    },
     "project-three": { ...placeholder, kind: "Mobile app", tags: ["iOS & Android", "Booking", "Payments", "Push notifications"] },
     "project-four": { ...placeholder, kind: "Telegram bot + AI assistant", tags: ["AI assistant", "Telegram", "CRM", "Automation"] },
-    "project-six": { ...placeholder, kind: "Web platform / dashboard", tags: ["Web app", "Dashboard", "Access roles", "API"] },
   } satisfies Record<ProjectSlug, ProjectText>,
   about: {
     metaTitle: "About",

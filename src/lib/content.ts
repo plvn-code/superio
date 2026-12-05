@@ -105,9 +105,14 @@ const projectBase: ProjectBase[] = [
     gallery: shots("boris-ukrainec", ["sneakers", "original", "catalog", "product", "winter", "store"]),
     mock: { layout: "store", tone: 4 },
   },
+  {
+    slug: "strong", category: "stores", year: "2026", url: "https://strongclo.com/",
+    cover: "/work/strong/cover.webp", mobile: "/work/strong/mobile.webp",
+    gallery: shots("strong", ["wardrobe", "story", "puffers", "production", "catalog", "product"]),
+    mock: { layout: "store", tone: 1 },
+  },
   { slug: "project-three", category: "apps", year: "2026", mock: { layout: "app", tone: 2 } },
   { slug: "project-four", category: "ai", year: "2026", mock: { layout: "bot", tone: 3 } },
-  { slug: "project-six", category: "apps", year: "2026", mock: { layout: "dashboard", tone: 5 } },
 ];
 
 export const projectSlugList = projectBase.map((p) => p.slug);
