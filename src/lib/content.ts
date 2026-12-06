@@ -111,6 +111,12 @@ const projectBase: ProjectBase[] = [
     gallery: shots("strong", ["wardrobe", "story", "puffers", "production", "catalog", "product"]),
     mock: { layout: "store", tone: 1 },
   },
+  {
+    slug: "dobrobut", category: "stores", year: "2026", url: "https://www.dobrobuts.com/",
+    cover: "/work/dobrobut/cover.webp", mobile: "/work/dobrobut/mobile.webp",
+    gallery: shots("dobrobut", ["hits", "news", "catalog", "category", "product", "reviews"]),
+    mock: { layout: "store", tone: 4 },
+  },
   { slug: "project-three", category: "apps", year: "2026", mock: { layout: "app", tone: 2 } },
   { slug: "project-four", category: "ai", year: "2026", mock: { layout: "bot", tone: 3 } },
 ];
@@ -137,13 +143,19 @@ export function getProjects(lang: Lang) {
 }
 export type Project = ReturnType<typeof getProjects>[number];
 
-/* ---------- Partners (PLACEHOLDERS: logo + photo per partner) ---------- */
+/* ---------- Partners (first ones real, the rest PLACEHOLDERS) ---------- */
 
-const partnerBase: { logo?: string; image?: string; url?: string }[] = Array.from({ length: 8 }, () => ({}));
+/** `light` = logo on a white card (logos supplied on a white background). `industries[i]` in the dictionaries matches this order. */
+type PartnerBase = { name?: string; logo?: string; url?: string; light?: boolean };
+
+const partnerBase: PartnerBase[] = [
+  { name: "ДОБРОБУТ", logo: "/partners/dobrobut.webp", url: "https://www.dobrobuts.com/", light: true },
+  ...Array.from({ length: 7 }, () => ({})),
+];
 
 export function getPartners(lang: Lang) {
   const t = getDict(lang).partners;
-  return partnerBase.map((p, i) => ({ ...p, name: t.name, industry: t.industries[i] ?? "" }));
+  return partnerBase.map((p, i) => ({ ...p, name: p.name ?? t.name, industry: t.industries[i] ?? "" }));
 }
 export type Partner = ReturnType<typeof getPartners>[number];
 

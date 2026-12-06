@@ -397,7 +397,11 @@ img, svg { display: block; max-width: 100%; }
 .partner-placeholder .mono { font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.6; }
 .partner-placeholder svg { color: var(--t-ink); }
 .partner-card:hover .partner-placeholder { transform: scale(1.06); }
-.partner-logo { position: relative; max-width: 70%; max-height: 40%; object-fit: contain; }
+.partner-logo { position: relative; max-width: 70%; max-height: 40%; object-fit: contain; transition: transform 0.6s var(--ease); }
+.partner-card:hover .partner-logo { transform: scale(1.05); }
+/* Real logo supplied on white: white card, logo blends into it. */
+.partner-art.is-light { --t-bg: #ffffff; --t-ink: #1f5130; --t-acc: #2f7a45; }
+.partner-art.is-light .partner-logo { max-width: 82%; mix-blend-mode: multiply; }
 .partner-index { position: absolute; left: 18px; top: 16px; font-size: 12px; color: var(--t-ink); opacity: 0.6; }
 .partner-meta { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 16px 4px 0; }
 .partner-name { font-weight: 700; font-size: 17px; }

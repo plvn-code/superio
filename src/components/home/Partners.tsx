@@ -123,11 +123,11 @@ export function Partners({ partners, portfolioHref, t }: { partners: Partner[]; 
         {partners.map((p, i) => {
           const body = (
             <>
-              <span className={`partner-art tone-${i % 6}`}>
+              <span className={`partner-art tone-${i % 6}${p.light ? " is-light" : ""}`}>
                 <span className="partner-pattern" />
                 {p.logo ? (
                   // eslint-disable-next-line @next/next/no-img-element
-                  <img src={p.logo} alt={`${t.logoAlt}: ${p.name}`} className="partner-logo" />
+                  <img src={p.logo} alt={`${t.logoAlt}: ${p.name}`} className="partner-logo" draggable={false} />
                 ) : (
                   <span className="partner-placeholder">
                     <LogoMark size={54} />

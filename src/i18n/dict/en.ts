@@ -88,7 +88,7 @@ export const en = {
     pages: "Slider pages",
     page: "Page",
     name: "Partner",
-    industries: ["Restaurant", "Fashion brand", "Real estate", "Beauty studio", "Logistics", "Clinic", "Online store", "Fitness club"],
+    industries: ["Home goods", "Fashion brand", "Real estate", "Beauty studio", "Logistics", "Clinic", "Online store", "Fitness club"],
   },
   stack: {
     eyebrow: "Selected work",
@@ -763,6 +763,27 @@ export const en = {
         "Own production — facts about the brand",
         "Catalog with categories and filters",
         "Product page with colors and sizes",
+      ],
+    },
+    dobrobut: {
+      title: "DOBROBUT",
+      kind: "Home goods store",
+      tags: ["Online store", "Next.js", "3,000+ products", "Loyalty program", "UA / EN / RU"],
+      summary:
+        "An online store for DOBROBUT, a chain of home goods stores: a catalog of more than 3,000 products — from kitchenware and textiles to toys and household chemicals — quick search, bonuses on every order and delivery all over Ukraine.",
+      challenge:
+        "DOBROBUT sold home goods in its offline stores. The chain needed to go online: a large catalog that is easy to find your way around, convenient ordering from a phone and delivery to any city in Ukraine.",
+      solution:
+        "We built the store on Next.js in the brand’s green: a promo slider, popular categories, bestsellers and new arrivals on the first screens. The catalog has nested categories, filters by price and availability, and search with a Ctrl K shortcut. Product pages show a photo gallery, delivery and payment options and bonus points; there is a cart, a wishlist, a personal account with a loyalty program, customer reviews and three languages — Ukrainian, English and Russian. Payment by card online via LiqPay or on delivery; shipping with Nova Poshta, Ukrposhta and Meest.",
+      result:
+        "The store is live at dobrobuts.com: more than 3,000 products, free delivery from 1,500 UAH, returns within 14 days and a mobile version with a bottom menu, so shopping from a phone is as fast as from a computer.",
+      captions: [
+        "Bestsellers with prices and bonus points",
+        "New arrivals",
+        "Catalog with filters by price and availability",
+        "Kitchen category with subcategories",
+        "Product page with delivery and payment options",
+        "Customer reviews and store benefits",
       ],
     },
     "project-three": { ...placeholder, kind: "Mobile app", tags: ["iOS & Android", "Booking", "Payments", "Push notifications"] },
