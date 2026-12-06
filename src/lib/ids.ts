@@ -26,7 +26,7 @@ export type PlanId = (typeof planIds)[number];
 export const projectCategoryIds = ["all", "sites", "stores", "apps", "ai", "design"] as const;
 export type ProjectCategoryId = (typeof projectCategoryIds)[number];
 
-export const projectSlugs = ["calmrage", "lasil", "boris-ukrainec", "strong", "dobrobut", "project-three", "project-four"] as const;
+export const projectSlugs = ["calmrage", "dobrobut", "boris-ukrainec", "strong", "lasil", "project-three", "project-four"] as const;
 export type ProjectSlug = (typeof projectSlugs)[number];
 
 export const navIds = ["services", "work", "pricing", "portfolio", "about", "contact"] as const;
