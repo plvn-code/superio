@@ -3,17 +3,17 @@ import { href, type Lang } from "@/i18n/config";
 import { navIds, type NavId } from "./ids";
 
 /**
- * Contacts and socials (language-neutral). Contact details are PLACEHOLDERS —
- * replace them with the real ones before launch (see docs/STATUS.md).
+ * Contacts and socials (language-neutral). Email, phone and Telegram are real (2026-12-07);
+ * Instagram, LinkedIn and Behance links are still PLACEHOLDERS (see docs/STATUS.md).
  */
 export const site = {
   name: "Superio",
-  email: "hello@superio.agency",
-  phone: "+380 00 000 00 00",
-  telegram: "superio_agency",
+  email: "superio.it.dev@gmail.com",
+  phone: "+380 67 105 53 05",
+  telegram: "superio_IT",
   socials: [
     { label: "Instagram", href: "https://instagram.com/" },
-    { label: "Telegram", href: "https://t.me/" },
+    { label: "Telegram", href: "https://t.me/superio_IT" },
     { label: "LinkedIn", href: "https://linkedin.com/" },
     { label: "Behance", href: "https://behance.net/" },
   ],
