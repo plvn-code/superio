@@ -13,7 +13,7 @@ export const site = {
   telegram: "superio_IT",
   socials: [
     { label: "Instagram", href: "https://instagram.com/" },
-    { label: "Telegram", href: "https://t.me/superio_IT" },
+    { label: "Telegram", href: "https://t.me/superio_news" },
     { label: "LinkedIn", href: "https://linkedin.com/" },
     { label: "Behance", href: "https://behance.net/" },
   ],
