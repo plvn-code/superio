@@ -12,7 +12,7 @@ export const site = {
   phone: "+380 67 105 53 05",
   telegram: "superio_IT",
   socials: [
-    { label: "Instagram", href: "https://instagram.com/" },
+    { label: "Instagram", href: "https://www.instagram.com/superio_it/" },
     { label: "Telegram", href: "https://t.me/superio_news" },
     { label: "LinkedIn", href: "https://linkedin.com/" },
     { label: "Behance", href: "https://behance.net/" },
