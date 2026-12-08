@@ -739,6 +739,27 @@ export const zh: Dict = {
         "顾客评价与商店优势",
       ],
     },
+    corso: {
+      title: "CORSO",
+      kind: "高端女装网店",
+      tags: ["网店", "Next.js", "UA / EN", "在线支付", "移动优先"],
+      summary:
+        "为乌克兰高端女装品牌 CORSO 打造的网店。品牌拥有自有工厂并采用意大利面料：时尚杂志风格的极简黑白设计，41 款单品，在线支付、分期付款，并在第聂伯设有门店。",
+      challenge:
+        "CORSO 此前通过 Instagram、Telegram 和第聂伯的门店销售。品牌需要一个与其服装同样高端的网店：外观精致、风格极简、手机端完美呈现，并支持真正的在线支付和各种便捷的下单方式。",
+      solution:
+        "我们以严谨的黑白配色和大字距的大写标题打造网店：FW 26/27 系列全屏首屏、新品与畅销款、“The Edit”编辑专栏、面料故事和 Lookbook。目录按分类和系列浏览；商品页提供颜色、尺码、尺码表以及三种购买方式：加入购物车、立即购买或预付 400 格里夫纳起下单。支持通过 monobank 刷卡支付（Apple Pay、Google Pay）、3–25 期分期付款、银行转账或 CORSO 礼品卡。网站还有个人中心、收藏夹、站内聊天（订单直接推送给 Telegram 上的客户经理），全站支持乌克兰语和英语。",
+      result:
+        "网店已在 corsoedit.com 上线：FW 26/27 与 Summer 26 系列共 41 款，可通过 monobank 在线支付和分期，Nova Poshta 1–2 天发货，可在第聂伯门店试穿；移动版与品牌本身一样高端。",
+      captions: [
+        "New in — 当季新品",
+        "“The Edit Nº 01: Deep Navy” 编辑专栏",
+        "Fabric first — 意大利羊毛、羊绒与棉",
+        "Lookbook “Winter, the CORSO way”",
+        "带分类的商品目录",
+        "含颜色、尺码和三种购买方式的商品页",
+      ],
+    },
     "project-three": { ...placeholder, kind: "移动应用", tags: ["iOS 与 Android", "预约", "支付", "推送通知"] },
     "project-four": { ...placeholder, kind: "Telegram 机器人 + AI 助手", tags: ["AI 助手", "Telegram", "CRM", "自动化"] },
   },

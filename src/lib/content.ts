@@ -117,6 +117,12 @@ const projectBase: ProjectBase[] = [
     gallery: shots("lasil", ["collections", "category", "product", "set", "hits", "cover"]),
     mock: { layout: "store", tone: 0 },
   },
+  {
+    slug: "corso", category: "stores", year: "2026", url: "https://corsoedit.com/",
+    cover: "/work/corso/cover.webp", mobile: "/work/corso/mobile.webp",
+    gallery: shots("corso", ["newin", "edit", "fabric", "lookbook", "catalog", "product"]),
+    mock: { layout: "store", tone: 2 },
+  },
   { slug: "project-three", category: "apps", year: "2026", mock: { layout: "app", tone: 2 } },
   { slug: "project-four", category: "ai", year: "2026", mock: { layout: "bot", tone: 3 } },
 ];

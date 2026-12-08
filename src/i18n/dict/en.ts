@@ -786,6 +786,27 @@ export const en = {
         "Customer reviews and store benefits",
       ],
     },
+    corso: {
+      title: "CORSO",
+      kind: "Premium women’s clothing store",
+      tags: ["Online store", "Next.js", "UA / EN", "Online payment", "Mobile first"],
+      summary:
+        "An online store for CORSO, a Ukrainian premium women’s clothing brand with its own production and Italian fabrics: a minimalist black-and-white design in the spirit of fashion magazines, 41 models, online payment, pay in parts and a store in Dnipro.",
+      challenge:
+        "CORSO sold through Instagram and Telegram and through its store in Dnipro. The brand needed a store as premium as its clothes — expensive-looking, minimalist, flawless on a phone — with real online payment and every way of ordering a customer might want.",
+      solution:
+        "We designed the store in strict black and white with wide-tracked uppercase type: a full-screen FW 26/27 hero, new arrivals and bestsellers, “The Edit” editorial blocks, a fabric story and a lookbook. The catalog has categories and collections; product pages show colors, sizes, a size chart and three ways to buy — add to cart, buy now or order with a prepayment from 400 UAH. Payment by card via monobank (Apple Pay, Google Pay), pay in parts in 3–25 installments, bank transfer or a CORSO gift certificate. There is a customer account, a wishlist, an on-site chat with orders sent to managers on Telegram, and the whole site works in Ukrainian and English.",
+      result:
+        "The store is live at corsoedit.com: 41 models of the FW 26/27 and Summer 26 collections, online payment and installments via monobank, shipping in 1–2 days with Nova Poshta and fitting in the Dnipro store — with a mobile version that feels as premium as the brand.",
+      captions: [
+        "New in — the season’s new arrivals",
+        "“The Edit Nº 01: Deep Navy” — an editorial block",
+        "Fabric first — Italian wool, cashmere and cotton",
+        "Lookbook “Winter, the CORSO way”",
+        "Catalog with categories",
+        "Product page with colors, sizes and three ways to buy",
+      ],
+    },
     "project-three": { ...placeholder, kind: "Mobile app", tags: ["iOS & Android", "Booking", "Payments", "Push notifications"] },
     "project-four": { ...placeholder, kind: "Telegram bot + AI assistant", tags: ["AI assistant", "Telegram", "CRM", "Automation"] },
   } satisfies Record<ProjectSlug, ProjectText>,
