@@ -37,8 +37,7 @@ export async function generateMetadata({ params }: LangParams): Promise<Metadata
       locale: langMeta[lang].og,
     },
     ...pageMeta(lang, "/"),
-    // Not launched yet — keep out of search results until the real content is in.
-    robots: { index: false, follow: false },
+    robots: { index: true, follow: true },
   };
 }
 
