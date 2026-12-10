@@ -17,7 +17,7 @@ open -a "Google Chrome" http://localhost:3003
 
 ## Deploy
 
-GitHub `plvn-code/superio` (private, `main`) → Vercel project `superio`, team plvn (`--scope plvn1`), auto-deploy on push → **https://superio-it.com** (domain bought via Vercel, DNS on Vercel, www → apex; superio-ten.vercel.app still works). Push only when the user asks. Form submissions are NOT stored on Vercel yet (see docs/STATUS.md).
+GitHub `plvn-code/superio` (private, `main`) → Vercel project `superio`, auto-deploy on push → **https://superio-it.com**. Since 2026-12-09 the Vercel project + domain belong to another account (deploy statuses point to vladgogals-projects), so the plvn CLI can no longer manage it — just push to `main`. Andrii (burialoleg61@gmail.com) also pushes to `main`: always `git fetch` and rebase before pushing. Form submissions are NOT stored on Vercel yet (see docs/STATUS.md).
 
 ## Stack
 
