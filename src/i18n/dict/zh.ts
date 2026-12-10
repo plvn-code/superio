@@ -760,6 +760,27 @@ export const zh: Dict = {
         "含颜色、尺码和三种购买方式的商品页",
       ],
     },
+    siarhei: {
+      title: "SIARHEI",
+      kind: "水管工网站，华沙",
+      tags: ["企业网站", "Next.js", "PL / EN / RU / UA", "WhatsApp 询单", "移动优先"],
+      summary:
+        "为华沙水管工 Siarhei 打造的网站，他拥有 12 年以上经验：黑蓝配色、以视频为主的深色设计，四种语言，来自 Instagram 的真实案例，235 条 Google 评价，一键通过 WhatsApp 或 Telegram 发起需求。",
+      challenge:
+        "Siarhei 原来只有一个单屏名片网站，而客户往往带着紧急问题而来——下水道堵塞或漏水——希望立刻确认师傅靠谱、今天就能上门。他需要一个几秒内建立信任、把访问转化为消息的网站。",
+      solution:
+        "我们打造了一个快速的网站：首屏是真实上门维修的视频；“遇到什么问题？”模块可直接打开带有预填消息的 WhatsApp；四项服务——疏通堵塞、紧急上门、洁具维修与更换、净水过滤器；以及 Siarhei 的简短介绍和数据：12 年以上经验、Google 5.0 分、150+ 个案例。另有 22 个带视频和筛选的真实案例、原文 Google 评价、从发消息到修好的三个步骤，联系方式仅限 WhatsApp、Telegram 和电话。网站支持波兰语、英语、俄语和乌克兰语。",
+      result:
+        "网站已在 santehnikwarszawa.pl 上线：四种语言、22 个真实案例、235 条评价、5.0 分评分，移动版一键即可给 Siarhei 打电话或发消息。",
+      captions: [
+        "服务——疏通、紧急上门、维修、过滤器",
+        "“你好，我是 Siarhei”——经验与数据",
+        "带视频的真实案例",
+        "Google 评价——235 位客户给出 5.0 分",
+        "修好水管的三个步骤",
+        "可按类型筛选的案例页",
+      ],
+    },
     "project-three": { ...placeholder, kind: "移动应用", tags: ["iOS 与 Android", "预约", "支付", "推送通知"] },
     "project-four": { ...placeholder, kind: "Telegram 机器人 + AI 助手", tags: ["AI 助手", "Telegram", "CRM", "自动化"] },
   },

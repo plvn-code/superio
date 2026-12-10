@@ -807,6 +807,27 @@ export const en = {
         "Product page with colors, sizes and three ways to buy",
       ],
     },
+    siarhei: {
+      title: "SIARHEI",
+      kind: "Plumber’s website, Warsaw",
+      tags: ["Business website", "Next.js", "PL / EN / RU / UA", "WhatsApp leads", "Mobile first"],
+      summary:
+        "A website for Siarhei, a plumber in Warsaw with 12+ years of experience: a dark, video-led design in black and blue, four languages, real jobs from Instagram, 235 Google reviews and one-tap requests to WhatsApp or Telegram.",
+      challenge:
+        "Siarhei had a one-screen business-card site, while his clients come with urgent problems — a blocked drain or a leak — and want to know right away that he is reliable and can come today. He needed a site that builds trust in seconds and turns a visit into a message.",
+      solution:
+        "We built a fast site with a video hero from real call-outs, a “What happened?” picker that opens WhatsApp with a ready message, four services — blockages, urgent call-outs, fixture repair and replacement, water filters — and a short story about Siarhei with the numbers: 12+ years, 5.0 on Google, 150+ jobs. A gallery of 22 real jobs with videos and filters, Google reviews in their original languages, three steps from message to repair and contacts only via WhatsApp, Telegram and phone. The site works in Polish, English, Russian and Ukrainian.",
+      result:
+        "The site is live at santehnikwarszawa.pl: four languages, 22 real jobs, 235 reviews with a 5.0 rating and a mobile version where calling or messaging Siarhei takes a single tap.",
+      captions: [
+        "Services — blockages, urgent call-outs, repairs, filters",
+        "“Hi, I’m Siarhei” — experience and numbers",
+        "Real jobs with videos",
+        "Google reviews — 5.0 from 235 clients",
+        "Three steps to working plumbing",
+        "Work page with filters by type of job",
+      ],
+    },
     "project-three": { ...placeholder, kind: "Mobile app", tags: ["iOS & Android", "Booking", "Payments", "Push notifications"] },
     "project-four": { ...placeholder, kind: "Telegram bot + AI assistant", tags: ["AI assistant", "Telegram", "CRM", "Automation"] },
   } satisfies Record<ProjectSlug, ProjectText>,

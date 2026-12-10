@@ -123,6 +123,12 @@ const projectBase: ProjectBase[] = [
     gallery: shots("corso", ["newin", "edit", "fabric", "lookbook", "catalog", "product"]),
     mock: { layout: "store", tone: 2 },
   },
+  {
+    slug: "siarhei", category: "sites", year: "2026", url: "https://santehnikwarszawa.pl/en/",
+    cover: "/work/siarhei/cover.webp", mobile: "/work/siarhei/mobile.webp",
+    gallery: shots("siarhei", ["services", "about", "work", "reviews", "steps", "works"]),
+    mock: { layout: "corporate", tone: 1 },
+  },
   { slug: "project-three", category: "apps", year: "2026", mock: { layout: "app", tone: 2 } },
   { slug: "project-four", category: "ai", year: "2026", mock: { layout: "bot", tone: 3 } },
 ];
